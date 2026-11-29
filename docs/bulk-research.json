@@ -1,46 +1,32 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-22",
+  "generated_at": "2026-11-29",
   "researched": 30,
   "official_source_found": 16,
-  "fields_verified": 28,
+  "fields_verified": 20,
   "funds": [
     {
       "id": "old-mutual-albaraka-income",
       "name": "Old Mutual Al Baraka Income Fund",
       "manager": "Old Mutual / Al Baraka",
-      "status": "partially_verified",
+      "status": "official_source_found",
       "sources_checked": [
         "https://www.albaraka.co.za/products/old-mutual-albaraka-income-fund"
       ],
-      "verified_fields": [
-        "ter",
-        "minimum_investment",
-        "risk_level",
-        "inception_date"
-      ],
-      "notes": [
-        "Official source states Shariah compliance, but governance/board evidence still needs confirmation."
-      ],
+      "verified_fields": [],
+      "notes": [],
       "official_source": "https://www.albaraka.co.za/products/old-mutual-albaraka-income-fund"
     },
     {
       "id": "old-mutual-albaraka-equity",
       "name": "Old Mutual Albaraka Equity Fund",
       "manager": "Old Mutual / Al Baraka",
-      "status": "partially_verified",
+      "status": "official_source_found",
       "sources_checked": [
         "https://www.albaraka.co.za/products/old-mutual-albaraka-equity-fund"
       ],
-      "verified_fields": [
-        "ter",
-        "minimum_investment",
-        "risk_level",
-        "inception_date"
-      ],
-      "notes": [
-        "Official source states Shariah compliance, but governance/board evidence still needs confirmation."
-      ],
+      "verified_fields": [],
+      "notes": [],
       "official_source": "https://www.albaraka.co.za/products/old-mutual-albaraka-equity-fund"
     },
     {
@@ -158,7 +144,12 @@
       "sources_checked": [
         "https://foord.co.za/investments/unit-trusts/foord-balanced-fund",
         "https://foord.co.za/insights/videos/what-are-respective-mandates-foord-flexible-and-foord-balanced-funds",
-        "https://foord.co.za/insights-and-commentary/foord-balanced-fund-placed-1st-over-5-years"
+        "https://foord.co.za/insights-and-commentary/foord-balanced-fund-placed-1st-over-5-years",
+        "https://foord.co.za/videos/foord-asia-ex-japan-fund-a-matrix-of-exciting-investment-opportunities",
+        "https://foord.co.za/videos-and-podcasts/foord-international-fund-a%20fund%20for%20all%20seasons",
+        "https://foord.co.za/the-foord-asia-ex-japan-fund-explained",
+        "https://foord.co.za/newsletter-foreword/foreword-issue-60-4th-quarter-2021/foord-equity-funds-new-portfolio-manager",
+        "https://foord.co.za/investments/unit-trusts/foord-international-feeder-fund"
       ],
       "verified_fields": [
         "minimum_investment",
