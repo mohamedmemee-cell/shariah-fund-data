@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:34:18Z",
+  "generated_at": "2026-12-13T21:23:09Z",
   "currency": "ZAR",
   "disclaimer": "Public fund information for research/planning. Past performance is not a guarantee of future returns. Verify figures against official fund documents before investing.",
   "funds": [
@@ -24,7 +24,7 @@
       "shariah_note": "Tracks the MSCI World Islamic Index via an underlying Islamic ETF.",
       "update_status": "fallback_manual",
       "updated": "2026-09-18",
-      "update_error": "Could not identify Satrix Fund (%) performance row"
+      "update_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "id": "satrix-shariah-top-40-etf",
@@ -46,7 +46,7 @@
       "shariah_note": "South African Shariah equity exposure.",
       "update_status": "fallback_manual",
       "updated": "2026-09-18",
-      "update_error": "Could not identify Satrix Fund (%) performance row"
+      "update_error": "503 Server Error: Service Unavailable for url: https://satrix.co.za/fund/mdd/STXSHA"
     },
     {
       "id": "camissa-islamic-balanced",
@@ -67,7 +67,7 @@
       "data_source_url": "https://cdn.prod.website-files.com/698c6b32d34c028d89b0efbc/6afaca25f5be4799c41a37f6_Camissa%20Islamic%20Balanced%20Fund_2610.pdf",
       "shariah_note": "Shariah-compliant multi-asset fund.",
       "update_status": "auto",
-      "updated": "2026-12-06T15:34:18Z"
+      "updated": "2026-12-13T21:23:09Z"
     },
     {
       "id": "old-mutual-albaraka-balanced",
@@ -76,19 +76,20 @@
       "category": "Balanced",
       "bucket": "Non-TFSA",
       "suggested_split": 35,
-      "oneYear": 17.0,
-      "threeYear": 11.8,
-      "fiveYear": 10.0,
-      "tenYear": 7.7,
-      "sinceInception": 8.3,
+      "oneYear": null,
+      "threeYear": null,
+      "fiveYear": null,
+      "tenYear": null,
+      "sinceInception": null,
       "ter": 1.46,
-      "data_as_of": "2026-07-31",
+      "data_as_of": null,
       "risk_level": "Moderate to High",
       "source_url": "https://www.albaraka.co.za/products/old-mutual-albaraka-balanced-fund",
       "data_source_url": "https://cdn.albaraka.co.za/omasf/OMAlbarakaBalancedFundJuly2026.pdf",
       "shariah_note": "AAOIFI standards as interpreted by the fund Shariah Supervisory Board.",
-      "update_status": "auto",
-      "updated": "2026-12-06T15:34:18Z"
+      "update_status": "fallback_manual",
+      "updated": "2026-09-18",
+      "update_error": "403 Client Error: Forbidden for url: https://cdn.albaraka.co.za/omasf/OMAlbarakaBalancedFundJuly2026.pdf"
     },
     {
       "id": "27four-shariah-income",
@@ -97,9 +98,9 @@
       "category": "Income",
       "bucket": "Non-TFSA",
       "suggested_split": 20,
-      "oneYear": 7.84,
-      "threeYear": 8.18,
-      "fiveYear": 7.25,
+      "oneYear": 7.29,
+      "threeYear": 8.04,
+      "fiveYear": 7.24,
       "tenYear": null,
       "sinceInception": null,
       "ter": 0.57,
@@ -109,7 +110,7 @@
       "data_source_url": "https://www.27four.com/factsheets/27four%20Shariah%20Income%20Fund.pdf",
       "shariah_note": "Shariah-compliant income allocation.",
       "update_status": "auto",
-      "updated": "2026-12-06T15:34:18Z"
+      "updated": "2026-12-13T21:23:09Z"
     },
     {
       "id": "camissa-islamic-high-yield",
@@ -130,7 +131,7 @@
       "data_source_url": "https://cdn.prod.website-files.com/698c6b32d34c028d89b0efbc/6afac9b8306258971172b46e_Camissa%20Islamic%20High%20Yield%20Fund_2610.pdf",
       "shariah_note": "Shariah-compliant high-yield/income fund.",
       "update_status": "auto",
-      "updated": "2026-12-06T15:34:18Z"
+      "updated": "2026-12-13T21:23:09Z"
     },
     {
       "id": "old-mutual-albaraka-income",
@@ -139,19 +140,20 @@
       "category": "Income",
       "bucket": "Watchlist",
       "suggested_split": 0,
-      "oneYear": 9.2,
-      "threeYear": 8.0,
-      "fiveYear": 7.2,
+      "oneYear": null,
+      "threeYear": null,
+      "fiveYear": null,
       "tenYear": null,
       "sinceInception": null,
-      "ter": 0.71,
-      "data_as_of": "2026-07-31",
+      "ter": 1.07,
+      "data_as_of": null,
       "risk_level": "Low",
       "source_url": "https://www.albaraka.co.za/products/old-mutual-albaraka-income-fund",
       "data_source_url": "https://cdn.albaraka.co.za/omasf/OMAlbarakaIncomeFundJuly2026.pdf",
       "shariah_note": "AAOIFI standards as interpreted by the fund Shariah Supervisory Board.",
-      "update_status": "auto",
-      "updated": "2026-12-06T15:34:18Z"
+      "update_status": "fallback_manual",
+      "updated": "2026-09-18",
+      "update_error": "403 Client Error: Forbidden for url: https://cdn.albaraka.co.za/omasf/OMAlbarakaIncomeFundJuly2026.pdf"
     },
     {
       "id": "old-mutual-albaraka-equity",
@@ -160,19 +162,20 @@
       "category": "Equity",
       "bucket": "Watchlist",
       "suggested_split": 0,
-      "oneYear": 24.0,
-      "threeYear": 14.4,
-      "fiveYear": 11.7,
-      "tenYear": 7.8,
-      "sinceInception": 13.1,
-      "ter": 1.76,
-      "data_as_of": "2026-07-31",
+      "oneYear": null,
+      "threeYear": null,
+      "fiveYear": null,
+      "tenYear": null,
+      "sinceInception": null,
+      "ter": null,
+      "data_as_of": null,
       "risk_level": "Low",
       "source_url": "https://www.albaraka.co.za/products/old-mutual-albaraka-equity-fund",
       "data_source_url": "https://cdn.albaraka.co.za/omasf/OMAlbarakaEquityFundJuly2026.pdf",
       "shariah_note": "AAOIFI standards as interpreted by the fund Shariah Supervisory Board.",
-      "update_status": "auto",
-      "updated": "2026-12-06T15:34:18Z"
+      "update_status": "fallback_manual",
+      "updated": "2026-09-18",
+      "update_error": "403 Client Error: Forbidden for url: https://cdn.albaraka.co.za/omasf/OMAlbarakaEquityFundJuly2026.pdf"
     },
     {
       "id": "27four-shariah-balanced",
@@ -193,7 +196,7 @@
       "data_source_url": "https://www.27four.com/factsheets/27four%20Shariah%20Balanced%20Fund%20of%20Funds.pdf",
       "shariah_note": "Shariah-compliant balanced allocation.",
       "update_status": "auto",
-      "updated": "2026-12-06T15:34:18Z"
+      "updated": "2026-12-13T21:23:09Z"
     },
     {
       "id": "oasis-crescent-balanced-progressive",

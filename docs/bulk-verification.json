@@ -8,13 +8,14 @@
       "alexforbes_corroborated": false,
       "checks": {
         "risk": true,
-        "performance": true,
+        "performance": false,
         "source_and_date": true,
         "minimum": true,
         "account": false,
         "shariah": true
       },
       "missing": [
+        "performance",
         "account"
       ]
     },
@@ -25,13 +26,14 @@
       "alexforbes_corroborated": false,
       "checks": {
         "risk": true,
-        "performance": true,
+        "performance": false,
         "source_and_date": true,
         "minimum": true,
         "account": false,
         "shariah": true
       },
       "missing": [
+        "performance",
         "account"
       ]
     },
