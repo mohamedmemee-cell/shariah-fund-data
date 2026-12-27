@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:01:38Z",
+  "generated_at": "2026-12-27T13:04:04Z",
   "currency": "ZAR",
   "disclaimer": "Public fund information for research/planning. Past performance is not a guarantee of future returns. Verify figures against official fund documents before investing.",
   "funds": [
@@ -67,7 +67,7 @@
       "data_source_url": "https://cdn.prod.website-files.com/698c6b32d34c028d89b0efbc/6b200b9ae32f2eb95836f921_Camissa%20Islamic%20Balanced%20Fund_2611.pdf",
       "shariah_note": "Shariah-compliant multi-asset fund.",
       "update_status": "auto",
-      "updated": "2026-12-20T12:01:38Z"
+      "updated": "2026-12-27T13:04:04Z"
     },
     {
       "id": "old-mutual-albaraka-balanced",
@@ -110,7 +110,7 @@
       "data_source_url": "https://www.27four.com/factsheets/27four%20Shariah%20Income%20Fund.pdf",
       "shariah_note": "Shariah-compliant income allocation.",
       "update_status": "auto",
-      "updated": "2026-12-20T12:01:38Z"
+      "updated": "2026-12-27T13:04:04Z"
     },
     {
       "id": "camissa-islamic-high-yield",
@@ -131,7 +131,7 @@
       "data_source_url": "https://cdn.prod.website-files.com/698c6b32d34c028d89b0efbc/6b200b3d03d498e83f408af2_Camissa%20Islamic%20High%20Yield%20Fund_2611.pdf",
       "shariah_note": "Shariah-compliant high-yield/income fund.",
       "update_status": "auto",
-      "updated": "2026-12-20T12:01:38Z"
+      "updated": "2026-12-27T13:04:04Z"
     },
     {
       "id": "old-mutual-albaraka-income",
@@ -196,7 +196,7 @@
       "data_source_url": "https://www.27four.com/factsheets/27four%20Shariah%20Balanced%20Fund%20of%20Funds.pdf",
       "shariah_note": "Shariah-compliant balanced allocation.",
       "update_status": "auto",
-      "updated": "2026-12-20T12:01:38Z"
+      "updated": "2026-12-27T13:04:04Z"
     },
     {
       "id": "oasis-crescent-balanced-progressive",
